@@ -5,6 +5,9 @@
     "catch-all-getting-started",
     "catch-all-repository-record-creation",
     "catch-all-record-life-cycle",
-    "guide-for-communities"
+    "guide-for-communities",
+    "release-history",
+    "release-history-brief",
+    "release-history-accordion"
   ]
 }
