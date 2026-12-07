@@ -6,3 +6,6 @@ node_modules/
 .next/
 out/
 .source/
+
+# Lokální interní poznámky (provoz, nasazení) – nikdy necommitovat
+INTERNAL.md
