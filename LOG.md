@@ -54,3 +54,16 @@ Nová struktura vydání:
 
 Číslo verze je v titulku i `id` kvůli opakování u dalších vydání. Screenshoty
 CESiD uvnitř accordionu jsou přes `Lightbox` + `ImageZoom`.
+
+### Sloučení na jednu stránku (2026-12-08)
+
+Testovací overlay sjednocen s podobou odeslanou do upstreamu
+(`NRP-CZ/documentation#32`):
+
+- `release-history.mdx` = dřívější `release-history-accordion` (titulek
+  „Release History“), tj. shrnutí + accordion s plnými poznámkami + `Lightbox`
+  a `ImageZoom` u screenshotů CESiD
+- smazány varianty `release-history-brief`, `release-history-accordion`,
+  `release-history-image-zoom`
+- `meta.json` obsahuje jedinou položku `release-history`
+- autolinky `<https://…>` zůstávají převedené na `[url](url)` (MDX je neumí)
