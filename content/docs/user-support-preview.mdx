@@ -28,15 +28,15 @@ for watchers. A dash means the queue is not managed through NRP Perun groups.
 ### Infrastructure Services
 
 | # | Service                                                   | Mail alias                                          | Queue                     | Description |
-|---|-----------------------------------------------------------|-----------------------------------------------------|---------------------------|-------------|
-| 1 | Generic support                                           | `support@eosc.cz`                                   | `eosc_cz-support`         | [support principles](https://docs.nrp.eosc.cz/en/docs/repo_admins/user_support/general-support-principles-in-the-NRP) |
-| 2 | Running apps in K8s; CESNET Invenio developers (see notes) | `nrp-repo_L3@eosc.cz`<br />`cesnet-invenio@eosc.cz` | `nrp-repo_L3`             | [running applications](https://docs.nrp.eosc.cz/en/docs/repo_admins/services-and-storage/running_applications) \| [repository implementations](https://docs.nrp.eosc.cz/en/docs/repo_admins/repository-implementations) |
-| 3 | Establishing new repositories                             | `nrp.repozitare@eosc.cz`                            | `nrp-repozitare`          | [conditions for creating repositories](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/conditions-for-creating-repositories) |
-| 4 | Storage services (Ceph)                                   | `du-support@cesnet.cz`                              | `du-support`              | [NRP storage and containers](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/nrp-storage-and-containers) \| [DU documentation](https://docs.du.cesnet.cz/) |
-| 5 | AAI (Perun, ProxyIdP)                                     | `perun@cesnet.cz`                                   | `perun`                   | [AAI in the NRP](https://docs.nrp.eosc.cz/en/docs/repo_admins/user_management_system/aai) \| [Perun](https://docs.account.e-infra.cz/en/docs/access/perun) |
-| 6 | Legal support                                             | `legal@eosc.cz`                                     | `einfracz-nrp-compliance` | [formal governing documents](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/formal-governing-documents) |
-| 7 | User Experience team                                      | `ux@e-infra.cz`                                     | `einfracz-ux`             | — |
-| 8 | Flagging spam                                             | —                                                   | `karantena`               | — |
+|----|-----------------------------------------------------------|-----------------------------------------------------|---------------------------|-------------|
+| 1. | Generic support                                           | `support@eosc.cz`                                   | `eosc_cz-support`         | [support principles](https://docs.nrp.eosc.cz/en/docs/repo_admins/user_support/general-support-principles-in-the-NRP) |
+| 2. | Running apps in K8s; CESNET Invenio developers (see notes) | `nrp-repo_L3@eosc.cz`<br />`cesnet-invenio@eosc.cz` | `nrp-repo_L3`             | [running applications](https://docs.nrp.eosc.cz/en/docs/repo_admins/services-and-storage/running_applications) \| [repository implementations](https://docs.nrp.eosc.cz/en/docs/repo_admins/repository-implementations) |
+| 3. | Establishing new repositories                             | `nrp.repozitare@eosc.cz`                            | `nrp-repozitare`          | [conditions for creating repositories](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/conditions-for-creating-repositories) |
+| 4. | Storage services (Ceph)                                   | `du-support@cesnet.cz`                              | `du-support`              | [NRP storage and containers](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/nrp-storage-and-containers) \| [DU documentation](https://docs.du.cesnet.cz/) |
+| 5. | AAI (Perun, ProxyIdP)                                     | `perun@cesnet.cz`                                   | `perun`                   | [AAI in the NRP](https://docs.nrp.eosc.cz/en/docs/repo_admins/user_management_system/aai) \| [Perun](https://docs.account.e-infra.cz/en/docs/access/perun) |
+| 6. | Legal support                                             | `legal@eosc.cz`                                     | `einfracz-nrp-compliance` | [formal governing documents](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/formal-governing-documents) |
+| 7. | User Experience team                                      | `ux@e-infra.cz`                                     | `einfracz-ux`             | — |
+| 8. | Flagging spam                                             | —                                                   | `karantena`               | — |
 
 **Notes:**
 - The `cesnet-invenio_developers` queue has been merged with `nrp-repo_L3` as it suits the teams better; all mail aliases are available as listed above. When using the web interface, create requests for CESNET Invenio developers in the `nrp-repo_L3` queue.
@@ -45,15 +45,15 @@ for watchers. A dash means the queue is not managed through NRP Perun groups.
 #### Perun Groups
 
 | # | Queue                     | Perun group |
-|---|---------------------------|-------------|
-| 1 | `eosc_cz-support`         | *to be confirmed* |
-| 2 | `nrp-repo_L3`             | `VO_repo_operations:rt_queues:repo_L3_support[_watchers]` |
-| 3 | `nrp-repozitare`          | `VO_repo_operations:rt_queues:nrp-repozitare[-watchers]` |
-| 4 | `du-support`              | — |
-| 5 | `perun`                   | — |
-| 6 | `einfracz-nrp-compliance` | *to be confirmed* |
-| 7 | `einfracz-ux`             | *to be confirmed* |
-| 8 | `karantena`               | — |
+|----|---------------------------|-------------|
+| 1. | `eosc_cz-support`         | *to be confirmed* |
+| 2. | `nrp-repo_L3`             | `VO_repo_operations:rt_queues:repo_L3_support[_watchers]` |
+| 3. | `nrp-repozitare`          | `VO_repo_operations:rt_queues:nrp-repozitare[-watchers]` |
+| 4. | `du-support`              | — |
+| 5. | `perun`                   | — |
+| 6. | `einfracz-nrp-compliance` | *to be confirmed* |
+| 7. | `einfracz-ux`             | *to be confirmed* |
+| 8. | `karantena`               | — |
 
 ### Repositories for End Users
 
@@ -63,44 +63,44 @@ entry in the [EOSC CZ catalogue of repositories](https://www.eosc.cz/en/services
 and in the [National Catalogue of Repositories (NKR)](https://repo.cz/).
 
 | # | Repository                                            | Mail alias                                          | Queue                       | Description |
-|---|-------------------------------------------------------|-----------------------------------------------------|-----------------------------|-------------|
-| 1 | [ArchaeoVault](https://archaeo-vault.cz)              | `digitalia@phil.muni.cz`                            | `mu-phil-digitalia`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/huma#archaeovault) \| [NKR](https://repo.cz/#objects/20.500.14818/9lloktrg) |
-| 2 | [Biodiv](https://biodiversity.cz)                     | `helpdesk-biodiv@e-infra.cz`                        | `nrp-biodiv`                | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/enviro#biodiv) \| [NKR](https://repo.cz/#objects/20.500.14818/9s56ubj8) |
-| 3 | [Catch-all Data Repository](https://datarepo.eosc.cz) | `datarepo@eosc.cz`                                  | `nrp-repo_datarepo`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/general#catch-all) \| [NKR](https://repo.cz/#objects/20.500.14818/sr3o5j0c) |
-| 4 | Chemical Biology                                      | `repo-chemical-biology@e-infra.cz`                  | `nrp-repo-chemical-biology` | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/bhf#chembio) \| [NKR](https://repo.cz/#objects/20.500.14818/emclc1s6) |
-| 5 | CzBIRD (Czech-BioImaging)                             | `cbird@e-infra.cz`                                  | `nrp-cbird`                 | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/bhf#czbird) \| [NKR](https://repo.cz/#objects/20.500.14818/srhtp4ek) |
-| 6 | [Digitalia MUNI ARTS](https://digitalia.phil.muni.cz) | `digitalia@phil.muni.cz`                            | `mu-phil-digitalia`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/huma#digitalia) \| [NKR](https://repo.cz/#objects/20.500.14818/uotm8dmm) |
-| 7 | [MBDB](https://mbdb-data.org)                         | `mbdb@ibt.cas.cz`                                   | — (not in RT)               | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/bhf#mbdb) \| [NKR](https://repo.cz/#objects/20.500.14818/m4riedm6) |
-| 8 | [Physics](http://invenio.fzu.cz/)                     | `physics-support@e-infra.cz`                        | `nrp-fyzika`                | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/physical-sciences#fyzika) \| [NKR](https://repo.cz/#objects/20.500.14818/4uznkhg6) |
+|----|-------------------------------------------------------|-----------------------------------------------------|-----------------------------|-------------|
+| 1. | [ArchaeoVault](https://archaeo-vault.cz)              | `digitalia@phil.muni.cz`                            | `mu-phil-digitalia`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/huma#archaeovault) \| [NKR](https://repo.cz/#objects/20.500.14818/9lloktrg) |
+| 2. | [Biodiv](https://biodiversity.cz)                     | `helpdesk-biodiv@e-infra.cz`                        | `nrp-biodiv`                | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/enviro#biodiv) \| [NKR](https://repo.cz/#objects/20.500.14818/9s56ubj8) |
+| 3. | [Catch-all Data Repository](https://datarepo.eosc.cz) | `datarepo@eosc.cz`                                  | `nrp-repo_datarepo`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/general#catch-all) \| [NKR](https://repo.cz/#objects/20.500.14818/sr3o5j0c) |
+| 4. | Chemical Biology                                      | `repo-chemical-biology@e-infra.cz`                  | `nrp-repo-chemical-biology` | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/bhf#chembio) \| [NKR](https://repo.cz/#objects/20.500.14818/emclc1s6) |
+| 5. | CzBIRD (Czech-BioImaging)                             | `cbird@e-infra.cz`                                  | `nrp-cbird`                 | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/bhf#czbird) \| [NKR](https://repo.cz/#objects/20.500.14818/srhtp4ek) |
+| 6. | [Digitalia MUNI ARTS](https://digitalia.phil.muni.cz) | `digitalia@phil.muni.cz`                            | `mu-phil-digitalia`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/huma#digitalia) \| [NKR](https://repo.cz/#objects/20.500.14818/uotm8dmm) |
+| 7. | [MBDB](https://mbdb-data.org)                         | `mbdb@ibt.cas.cz`                                   | — (not in RT)               | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/bhf#mbdb) \| [NKR](https://repo.cz/#objects/20.500.14818/m4riedm6) |
+| 8. | [Physics](http://invenio.fzu.cz/)                     | `physics-support@e-infra.cz`                        | `nrp-fyzika`                | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/physical-sciences#fyzika) \| [NKR](https://repo.cz/#objects/20.500.14818/4uznkhg6) |
 
 Chemical Biology and CzBIRD have no public instance yet.
 
 #### Perun Groups
 
 | # | Queue                       | Perun group |
-|---|-----------------------------|-------------|
-| 1 | `mu-phil-digitalia`         | — |
-| 2 | `nrp-biodiv`                | `VO_prfuk_nrp:RT:nrp-biodiv[-watchers]` |
-| 3 | `nrp-repo_datarepo`         | `VO_repo_datarepo_prod:rt_queues:support[-watchers]` |
-| 4 | `nrp-repo-chemical-biology` | `VO_repo_chembio_prod:rt_queues:support[-watchers]` |
-| 5 | `nrp-cbird`                 | `VO_repo_cbird_prod:rt_queues:nrp-cbird[-watchers]` |
-| 6 | `mu-phil-digitalia`         | — |
-| 7 | — (not in RT)               | — |
-| 8 | `nrp-fyzika`                | `VO_repo_physics_prod:rt_queues:nrp-fyzika[-watchers]` |
+|----|-----------------------------|-------------|
+| 1. | `mu-phil-digitalia`         | — |
+| 2. | `nrp-biodiv`                | `VO_prfuk_nrp:RT:nrp-biodiv[-watchers]` |
+| 3. | `nrp-repo_datarepo`         | `VO_repo_datarepo_prod:rt_queues:support[-watchers]` |
+| 4. | `nrp-repo-chemical-biology` | `VO_repo_chembio_prod:rt_queues:support[-watchers]` |
+| 5. | `nrp-cbird`                 | `VO_repo_cbird_prod:rt_queues:nrp-cbird[-watchers]` |
+| 6. | `mu-phil-digitalia`         | — |
+| 7. | — (not in RT)               | — |
+| 8. | `nrp-fyzika`                | `VO_repo_physics_prod:rt_queues:nrp-fyzika[-watchers]` |
 
 ### NRP Services for End Users
 
 These queues serve NRP services that are not repositories.
 
 | # | Service                                         | Mail alias            | Queue     | Description |
-|---|-------------------------------------------------|-----------------------|-----------|-------------|
-| 1 | [Data Stewardship Wizard](https://dmp.eosc.cz/) | `support@dmp.eosc.cz` | `nrp-dsw` | —           |
+|----|-------------------------------------------------|-----------------------|-----------|-------------|
+| 1. | [Data Stewardship Wizard](https://dmp.eosc.cz/) | `support@dmp.eosc.cz` | `nrp-dsw` | —           |
 
 #### Perun Groups
 
 | # | Queue     | Perun group |
-|---|-----------|-------------|
-| 1 | `nrp-dsw` | *to be confirmed* (`VO_dsw_nrp…`) |
+|----|-----------|-------------|
+| 1. | `nrp-dsw` | *to be confirmed* (`VO_dsw_nrp…`) |
 
 ### Tools for User Support
 
