@@ -20,22 +20,38 @@ We provide a list of NRP-relevant supporting channels.
 When in doubt, transfer the ticket to `eosc_cz-support` (which is the queue
 behind support@eosc.cz), they should know what to do.
 
+Membership in the RT queues is managed through Perun groups, listed under each
+table below. The `[-watchers]` suffix means there is also a companion group of
+the same name with that suffix for watchers. Queues not listed there are not
+managed through NRP Perun groups.
+
 ### Infrastructure Services
 
-| Queue                     | Mail alias                                         | Responsibilities                                                              |
-|---------------------------|----------------------------------------------------|-------------------------------------------------------------------------------|
-| `eosc_cz-support`         | `support@eosc.cz`                                  | Generic support, triaging requests                                            |
-| `nrp-repo_L3`             | `nrp-repo_L3@eosc.cz`<br />`cesnet-invenio@eosc.cz` | Running applications in the NRP Kubernetes; CESNET Invenio developers (see notes) |
-| `nrp-repozitare`          | `nrp.repozitare@eosc.cz`                           | Establishing new repositories                                                 |
-| `du-support`              | `du-support@cesnet.cz`                             | e-INFRA CZ and NRP storage services (Ceph)                                    |
-| `perun`                   | `perun@cesnet.cz`                                  | AAI support (Perun, ProxyIdP)                                                 |
-| `einfracz-nrp-compliance` | `legal@eosc.cz`                                    | Legal support of NRP                                                          |
-| `einfracz-ux`             | `ux@e-infra.cz`                                    | User Experience team                                                          |
-| `karantena`               | —                                                  | Flagging spam                                                                 |
+| Service                                                              | Mail alias                                          | Queue                     | Description |
+|----------------------------------------------------------------------|-----------------------------------------------------|---------------------------|-------------|
+| Generic support, triaging requests                                   | `support@eosc.cz`                                   | `eosc_cz-support`         | [support principles](https://docs.nrp.eosc.cz/en/docs/repo_admins/user_support/general-support-principles-in-the-NRP) |
+| Running applications in the NRP Kubernetes; CESNET Invenio developers (see notes) | `nrp-repo_L3@eosc.cz`<br />`cesnet-invenio@eosc.cz` | `nrp-repo_L3`             | [running applications](https://docs.nrp.eosc.cz/en/docs/repo_admins/services-and-storage/running_applications) \| [repository implementations](https://docs.nrp.eosc.cz/en/docs/repo_admins/repository-implementations) |
+| Establishing new repositories                                        | `nrp.repozitare@eosc.cz`                            | `nrp-repozitare`          | [conditions for creating repositories](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/conditions-for-creating-repositories) |
+| e-INFRA CZ and NRP storage services (Ceph)                           | `du-support@cesnet.cz`                              | `du-support`              | [NRP storage and containers](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/nrp-storage-and-containers) \| [DU documentation](https://docs.du.cesnet.cz/) |
+| AAI support (Perun, ProxyIdP)                                        | `perun@cesnet.cz`                                   | `perun`                   | [AAI in the NRP](https://docs.nrp.eosc.cz/en/docs/repo_admins/user_management_system/aai) \| [Perun](https://docs.account.e-infra.cz/en/docs/access/perun) |
+| Legal support of NRP                                                 | `legal@eosc.cz`                                     | `einfracz-nrp-compliance` | [formal governing documents](https://docs.nrp.eosc.cz/en/docs/repo_admins/operating-repositories-in-the-nrp/formal-governing-documents) |
+| User Experience team                                                 | `ux@e-infra.cz`                                     | `einfracz-ux`             | — |
+| Flagging spam                                                        | —                                                   | `karantena`               | — |
 
 **Notes:**
 - The `cesnet-invenio_developers` queue has been merged with `nrp-repo_L3` as it suits the teams better; all mail aliases are available as listed above. When using the web interface, create requests for CESNET Invenio developers in the `nrp-repo_L3` queue.
 - The groups for handling RT heavily use indirect membership. Don't put people directly into them if they already are in a suitable group that is indirectly linked to the RT one.
+
+#### Perun Groups
+
+| Queue                     | Perun group |
+|---------------------------|-------------|
+| `nrp-repo_L3`             | `VO_repo_operations:rt_queues:repo_L3_support[_watchers]` |
+| `nrp-repozitare`          | `VO_repo_operations:rt_queues:nrp-repozitare[-watchers]` |
+| `eosc_cz-support`         | *to be confirmed* |
+| `einfracz-nrp-compliance` | *to be confirmed* |
+| `einfracz-ux`             | *to be confirmed* |
+| `karantena`               | — |
 
 ### Repositories for End Users
 
@@ -48,7 +64,7 @@ and in the [National Catalogue of Repositories (NKR)](https://repo.cz/).
 |-------------------------------------------------------|-----------------------------------------------------|-----------------------------|-------------|
 | [ArchaeoVault](https://archaeo-vault.cz)              | `digitalia@phil.muni.cz`                            | `mu-phil-digitalia`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/huma#archaeovault) \| [NKR](https://repo.cz/#objects/20.500.14818/9lloktrg) |
 | [Biodiv](https://biodiversity.cz)                     | `helpdesk-biodiv@e-infra.cz`                        | `nrp-biodiv`                | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/enviro#biodiv) \| [NKR](https://repo.cz/#objects/20.500.14818/9s56ubj8) |
-| [Catch-all Data Repository](https://datarepo.eosc.cz) | `datarepo@eosc.cz`<br />`nrp-repo_datarepo@eosc.cz` | `nrp-repo_datarepo`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/general#catch-all) \| [NKR](https://repo.cz/#objects/20.500.14818/sr3o5j0c) |
+| [Catch-all Data Repository](https://datarepo.eosc.cz) | `datarepo@eosc.cz` | `nrp-repo_datarepo`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/general#catch-all) \| [NKR](https://repo.cz/#objects/20.500.14818/sr3o5j0c) |
 | Chemical Biology                                      | `repo-chemical-biology@e-infra.cz`                  | `nrp-repo-chemical-biology` | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/bhf#chembio) \| [NKR](https://repo.cz/#objects/20.500.14818/emclc1s6) |
 | CzBIRD (Czech-BioImaging)                             | `cbird@e-infra.cz`                                  | `nrp-cbird`                 | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/bhf#czbird) \| [NKR](https://repo.cz/#objects/20.500.14818/srhtp4ek) |
 | [Digitalia MUNI ARTS](https://digitalia.phil.muni.cz) | `digitalia@phil.muni.cz`                            | `mu-phil-digitalia`         | [EOSC.cz](https://www.eosc.cz/en/services/data-storage/catalogue-of-repositories-in-the-ndi/huma#digitalia) \| [NKR](https://repo.cz/#objects/20.500.14818/uotm8dmm) |
@@ -57,32 +73,7 @@ and in the [National Catalogue of Repositories (NKR)](https://repo.cz/).
 
 Chemical Biology and CzBIRD have no public instance yet.
 
-### NRP Services for End Users
-
-These queues serve NRP services that are not repositories.
-
-| Service                                         | Mail alias            | Queue     | Description |
-|-------------------------------------------------|-----------------------|-----------|-------------|
-| [Data Stewardship Wizard](https://dmp.eosc.cz/) | `support@dmp.eosc.cz` | `nrp-dsw` | —           |
-
-### Perun Groups Behind the RT Queues
-
-Membership in the RT queues is managed through Perun groups. The `[-watchers]`
-suffix means there is also a companion group of the same name with that suffix
-for watchers.
-
-#### Infrastructure
-
-| Queue                     | Perun group |
-|---------------------------|-------------|
-| `nrp-repo_L3`             | `VO_repo_operations:rt_queues:repo_L3_support[_watchers]` |
-| `nrp-repozitare`          | `VO_repo_operations:rt_queues:nrp-repozitare[-watchers]` |
-| `eosc_cz-support`         | *to be confirmed* |
-| `einfracz-nrp-compliance` | *to be confirmed* |
-| `einfracz-ux`             | *to be confirmed* |
-| `karantena`               | — |
-
-#### Repositories
+#### Perun Groups
 
 | Queue                       | Perun group |
 |-----------------------------|-------------|
@@ -93,13 +84,19 @@ for watchers.
 | `nrp-repo_datarepo`         | `VO_repo_datarepo_prod:rt_queues:support[-watchers]` |
 | `mu-phil-digitalia`         | — |
 
-#### NRP Services
+### NRP Services for End Users
+
+These queues serve NRP services that are not repositories.
+
+| Service                                         | Mail alias            | Queue     | Description |
+|-------------------------------------------------|-----------------------|-----------|-------------|
+| [Data Stewardship Wizard](https://dmp.eosc.cz/) | `support@dmp.eosc.cz` | `nrp-dsw` | —           |
+
+#### Perun Groups
 
 | Queue     | Perun group |
 |-----------|-------------|
 | `nrp-dsw` | *to be confirmed* (`VO_dsw_nrp…`) |
-
-Queues not listed here are not managed through NRP Perun groups.
 
 ### Tools for User Support
 
