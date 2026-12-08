@@ -2,6 +2,9 @@
 title: Release History
 ---
 
+import { Accordion, Accordions } from 'fumadocs-ui/components/accordion';
+import { ImageZoom, Lightbox } from 'fumadocs-ui/components/image-zoom';
+
 Last updated: Dec 7, 2026
 
 This page lists user-visible changes in the Data Catch-all Repository, newest
@@ -9,6 +12,14 @@ first. Only releases deployed to production are listed; other releases are
 deployed to testing environments only.
 
 ## 14.5.0 — December 1, 2026
+
+- Sign-in through CESiD
+- New metadata export formats and ARK persistent identifiers
+- RO-Crate import and CCMM 2.0 in OAI-PMH
+- Improved record statistics and date entry
+
+<Accordions type="single">
+  <Accordion title="Read the full release notes for 14.5.0" id="release-notes-14-5-0">
 
 ### Sign-in through CESiD
 
@@ -26,9 +37,26 @@ Signing in through CESiD takes three steps:
    your basic data from CESiD (`openid`, `profile`, `eduperson_entitlement`,
    `email`) by selecting **ALLOW**.
 
-![CESiD institution search and alternative sign-in methods](/img/nrp/catch-all-data-repository/cesid-find-institution.png)
+Click a screenshot to enlarge it.
 
-![CESiD consent screen listing the requested data and the ALLOW button](/img/nrp/catch-all-data-repository/cesid-consent.png)
+<Lightbox>
+  <div className="not-prose grid grid-cols-1 gap-4 sm:grid-cols-2">
+    <ImageZoom
+      src="/img/nrp/catch-all-data-repository/cesid-find-institution.png"
+      alt="CESiD institution search and alternative sign-in methods"
+      width={831}
+      height={1145}
+      className="w-full rounded-lg border"
+    />
+    <ImageZoom
+      src="/img/nrp/catch-all-data-repository/cesid-consent.png"
+      alt="CESiD consent screen listing the requested data and the ALLOW button"
+      width={982}
+      height={813}
+      className="w-full rounded-lg border"
+    />
+  </div>
+</Lightbox>
 
 Select **Remember this choice** to have CESiD remember your institution, so
 that you are not asked to select it again on your next sign-in.
@@ -102,3 +130,6 @@ Questions and problems go to the
 (support@eosc.cz, +420 234 680 222, available 24/7).
 
 [Full changelog 14.2.6 → 14.5.0](https://github.com/NRP-CZ/datarepo/compare/deployment/14.2.6...deployment/14.5.0)
+
+  </Accordion>
+</Accordions>

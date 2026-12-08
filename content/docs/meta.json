@@ -6,9 +6,6 @@
     "catch-all-repository-record-creation",
     "catch-all-record-life-cycle",
     "guide-for-communities",
-    "release-history",
-    "release-history-brief",
-    "release-history-accordion",
-    "release-history-image-zoom"
+    "release-history"
   ]
 }
